@@ -37,6 +37,7 @@
       <a href="#about" data-i18n="nav.about">회사소개</a>
       <a href="#business" data-i18n="nav.business">사업분야</a>
       <a href="#manufacturing" data-i18n="nav.mfg">제조역량</a>
+      <a href="#plant2" data-i18n="nav.plant2">2공장 3D</a>
       <a href="#customers" data-i18n="nav.customers">고객사</a>
       <a href="#network" data-i18n="nav.network">글로벌 네트워크</a>
       <a href="#contact" data-i18n="nav.contact">문의하기</a>
@@ -232,7 +233,7 @@
       </div>
       <div class="plants reveal">
         <div class="plant"><span class="badge">PLANT 1</span><h4 data-i18n="pl1.t">천안 1공장 (직산읍)</h4><p data-i18n="pl1.d">대지 3,368㎡ · 건평 310평 · 2021년 자가공장 입주</p></div>
-        <div class="plant"><span class="badge">PLANT 2</span><h4 data-i18n="pl2.t">천안 2공장 (성거읍)</h4><p data-i18n="pl2.d">대지 6,959㎡ · 2025년 9월 생산 개시</p></div>
+        <div class="plant"><span class="badge">PLANT 2</span><h4 data-i18n="pl2.t">천안 2공장 (성거읍)</h4><p data-i18n="pl2.d">대지 4,834㎡ · 연면적 1,929㎡ (철골조 2층) · 2025년 9월 생산 개시</p></div>
         <div class="plant"><span class="badge">SMART</span><h4 data-i18n="pl3.t">스마트팩토리 · R&amp;D</h4><p data-i18n="pl3.d">ERP 기반 생산관리, 기업부설연구소 운영</p></div>
       </div>
     </div>
@@ -245,6 +246,18 @@
       <div class="cert reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6M10 3v6L4.5 19A1.5 1.5 0 0 0 6 21h12a1.5 1.5 0 0 0 1.5-2L14 9V3"/></svg></span><div><h4 data-i18n="c5t">기업부설연구소</h4><p data-i18n="c5">2023년 1월 설립</p></div></div>
       <div class="cert reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></span><div><h4 data-i18n="c6t">특허 등록</h4><p data-i18n="c6">온도 센서 구조체 외</p></div></div>
     </div>
+  </div>
+</section>
+
+<!-- ===== Plant 2 in 3D ===== -->
+<section class="section soft" id="plant2">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Plant 2 · 3D</span>
+      <h2 data-i18n="p3d.title">2공장을 3D로 둘러보세요</h2>
+      <p data-i18n="p3d.lead">2025년 9월 가동을 시작한 천안 2공장입니다. 건축 도면을 바탕으로 만든 모형을 마우스나 손가락으로 돌려 보고 확대해 보세요.</p>
+    </div>
+    <div id="plant3d" class="viewer3d reveal" aria-label="천안 2공장 3D 모형" data-i18n-attr="aria-label:p3d.aria"></div>
   </div>
 </section>
 
@@ -410,5 +423,16 @@
 
 <script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>
+<script type="module">
+  // Load the 3D model only when its section comes near the screen.
+  const el = document.getElementById("plant3d");
+  const io = new IntersectionObserver(async ([en]) => {
+    if (!en.isIntersecting) return;
+    io.disconnect();
+    const { mountViewerUI } = await import("./assets/js/plant3d-ui.js");
+    mountViewerUI(el);
+  }, { rootMargin: "400px 0px" });
+  io.observe(el);
+</script>
 </body>
 </html>

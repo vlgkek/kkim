@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TZ Bitec 천안 2공장 3D</title>
+<meta name="claude:search" content="Interactive 3D model of the TZ Bitec Plant 2 factory building in Cheonan, built from its architectural drawings. Visitors rotate and zoom the two-storey steel factory, its parking and site, and switch between aerial, front, side and top views. Grey and navy factory with blue canopies on a light sky.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  html, body { height: 100%; }
+  body { overflow: hidden; background: #0f1d40; }
+  .viewer3d { position: fixed; inset: 0; height: 100%; min-height: 0; border-radius: 0; }
+  .back { position: absolute; left: 16px; top: 16px; z-index: 3; }
+</style>
+</head>
+<body>
+<div class="viewer3d" id="viewer">
+  <a class="v3d-chip back" href="index.html#plant2">← TZ Bitec</a>
+</div>
+<script type="module">
+  import { mountViewerUI } from "./assets/js/plant3d-ui.js";
+  mountViewerUI(document.getElementById("viewer"), { full: true });
+</script>
+</body>
+</html>
