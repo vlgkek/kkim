@@ -2,7 +2,7 @@
   "use strict";
   var LANGS = ["ko", "en", "zh"];
   var KO_ERR = "회사명, 담당자, 이메일, 문의 내용을 입력하고 개인정보 수집에 동의해 주세요.";
-  var CONTACT_EMAIL = "tzcorp@tz-corporation.com";
+  var CONTACT_EMAIL = "hmkim@tz-corporation.com";
   var header = document.getElementById("header");
   var original = {}; // Korean text captured from the page
   var currentLang = "ko";

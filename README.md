@@ -35,7 +35,7 @@ docs/                 기획 자료 (본사 사이트 분석)
 
 | 항목 | 현재 상태 | 확인 필요 |
 |---|---|---|
-| 문의 이메일 | 본사 대표메일 `tzcorp@tz-corporation.com` | TZB 전용 메일 주소가 있으면 `index.html`과 `assets/js/main.js`의 `CONTACT_EMAIL` 교체 |
+| 문의 이메일 | 회사소개서 표지의 Contact 메일 `hmkim@tz-corporation.com` | TZB 전용 대표메일을 만들면 `index.html`과 `assets/js/main.js`의 `CONTACT_EMAIL` 교체 |
 | 문의 양식 | 방문자의 메일 프로그램을 여는 방식 | 서버 전송(폼 서비스)이 필요하면 호스팅 결정 후 연결 |
 | 2공장 면적 | 대지 6,959㎡ (TZE 소개서 기준) | TZH 소개서에는 "대지 3,368㎡, 건평 1,000평"으로 달라 확인 필요 |
 | 설립일 | 2020년 10월 | 소개서 10월 1일 / 본사 사이트 10월 16일 |
