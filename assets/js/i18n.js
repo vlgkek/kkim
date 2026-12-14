@@ -92,7 +92,7 @@ window.I18N = {
     "con.title": "Quotes &amp; Development Inquiries",
     "con.lead": "New part development, production quotes, partnership proposals — ask us anything. Our team will get back to you promptly.",
     "con.p1": "Plant 1", "con.p1a": "135 Jeongja 1-gil, Jiksan-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Korea",
-    "con.p2": "Plant 2", "con.p2a": "72 Samgok 1-gil, Seonggeo-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Korea",
+    "con.p2": "Plant 2", "con.p2a": "71 Samgok 2-gil, Seonggeo-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do, Korea",
     "con.tel": "Phone · Fax", "con.mail": "Email",
     "f.title": "Online Inquiry", "f.company": "Company", "f.name": "Name", "f.email": "Email", "f.phone": "Phone",
     "f.type": "Inquiry type", "f.o1": "Production quote", "f.o2": "New part development", "f.o3": "Partnership", "f.o4": "Other",
@@ -100,7 +100,7 @@ window.I18N = {
     "f.agree": "I agree to the collection and use of my personal information (company, name, phone, email) to answer this inquiry.",
     "f.submit": "Send Inquiry", "f.hint": "Clicking the button opens your email app.",
     "f.err": "Please fill in company, name, email and message, and check the consent box.",
-    "foot.addr": "TZ Bitec Co., Ltd. · CEO Kim Hong-woo, Kim Hong-min<br>Plant 1: 135 Jeongja 1-gil, Jiksan-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do<br>Plant 2: 72 Samgok 1-gil, Seonggeo-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do<br>T. +82-41-584-9307 · F. +82-41-584-9309"
+    "foot.addr": "TZ Bitec Co., Ltd. · CEO Kim Hong-woo, Kim Hong-min<br>Plant 1: 135 Jeongja 1-gil, Jiksan-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do<br>Plant 2: 71 Samgok 2-gil, Seonggeo-eup, Seobuk-gu, Cheonan-si, Chungcheongnam-do<br>T. +82-41-584-9307 · F. +82-41-584-9309"
   },
 
   zh: {
@@ -194,7 +194,7 @@ window.I18N = {
     "con.title": "询价·开发咨询",
     "con.lead": "新零部件开发、量产报价、合作提案等，欢迎随时咨询。我们的负责人会尽快与您联系。",
     "con.p1": "第一工厂", "con.p1a": "韩国忠清南道天安市西北区稷山邑亭子 1 街 135",
-    "con.p2": "第二工厂", "con.p2a": "韩国忠清南道天安市西北区城居邑三谷 1 街 72",
+    "con.p2": "第二工厂", "con.p2a": "韩国忠清南道天安市西北区城居邑三谷 2 街 71",
     "con.tel": "电话 · 传真", "con.mail": "邮箱",
     "f.title": "在线咨询", "f.company": "公司名称", "f.name": "联系人", "f.email": "邮箱", "f.phone": "电话",
     "f.type": "咨询类别", "f.o1": "量产报价", "f.o2": "新零部件开发", "f.o3": "合作提案", "f.o4": "其他",
@@ -202,6 +202,6 @@ window.I18N = {
     "f.agree": "同意为答复咨询而收集和使用个人信息（公司名称、姓名、电话、邮箱）。",
     "f.submit": "发送咨询", "f.hint": "点击按钮后将打开您的邮件程序。",
     "f.err": "请填写公司名称、联系人、邮箱和咨询内容，并勾选同意。",
-    "foot.addr": "TZ Bitec 株式会社 · 代表理事 Kim Hong-woo、Kim Hong-min<br>第一工厂：韩国忠清南道天安市西北区稷山邑亭子 1 街 135<br>第二工厂：韩国忠清南道天安市西北区城居邑三谷 1 街 72<br>电话 +82-41-584-9307 · 传真 +82-41-584-9309"
+    "foot.addr": "TZ Bitec 株式会社 · 代表理事 Kim Hong-woo、Kim Hong-min<br>第一工厂：韩国忠清南道天安市西北区稷山邑亭子 1 街 135<br>第二工厂：韩国忠清南道天安市西北区城居邑三谷 2 街 71<br>电话 +82-41-584-9307 · 传真 +82-41-584-9309"
   }
 };
