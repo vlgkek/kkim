@@ -77,10 +77,6 @@ window.I18N = {
     c4t: "Venture Company", c4: "October 2022", c5t: "Corporate R&amp;D Center", c5: "Established January 2023",
     c6t: "Registered Patents", c6: "Temperature sensor structure and more",
 
-    "nav.plant2": "Plant 2 in 3D",
-    "p3d.title": "Explore Plant 2 in 3D",
-    "p3d.lead": "Our Cheonan Plant 2 started operating in September 2025. Rotate and zoom this model, built from the architectural drawings, with your mouse or finger.",
-    "p3d.aria": "3D model of Cheonan Plant 2",
     "cus.title": "Our Customers",
     "cus.lead": "We supply parts to leading Korean medical device, home appliance and automotive companies.",
     "cus.group": "Key partners of the TZ Corporation group",
@@ -183,10 +179,6 @@ window.I18N = {
     c4t: "风险企业认证", c4: "2022 年 10 月", c5t: "企业附属研究所", c5: "2023 年 1 月成立",
     c6t: "专利注册", c6: "温度传感器结构体等",
 
-    "nav.plant2": "第二工厂 3D",
-    "p3d.title": "3D 浏览第二工厂",
-    "p3d.lead": "天安第二工厂于 2025 年 9 月投产。这是根据建筑图纸制作的模型，可用鼠标或手指旋转、缩放。",
-    "p3d.aria": "天安第二工厂 3D 模型",
     "cus.title": "合作客户",
     "cus.lead": "我们为韩国领先的医疗器械、生活家电和汽车零部件企业供应零部件。",
     "cus.group": "TZ Corporation 集团主要合作伙伴",
